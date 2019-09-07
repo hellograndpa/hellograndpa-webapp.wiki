@@ -7,7 +7,7 @@ Estos son los acuerdos que tenemos que seguir para trabajar con los mensajes de 
 `[Tipo] Accion: #id Sujetos`
 
 Ej. 
-[fix] fix #43 fix an issue when user try to login
+[fix] fix: #43 fix an issue when user try to login
 
 **Tipos**
 
